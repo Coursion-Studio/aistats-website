@@ -80,7 +80,7 @@
           <li><strong>Usage snapshots</strong> (quotas, limits, spending numbers returned by each provider) are cached in a local SwiftData database inside the app's App Group container so that the app and its widget can read the same data.</li>
           <li><strong>Preferences</strong> such as notification thresholds, polling pause state, and appearance options are stored in the app's own <code>UserDefaults</code>.</li>
         </ul>
-        <p>None of this ever leaves your device.</p>
+        <p>None of this is sent to us. The only thing that leaves your device is what the app sends to the provider you chose, as described below.</p>
 
         <h2>5. Network traffic</h2>
         <p>The only network requests the app makes are <strong>directly from your device to the AI provider you chose</strong>, using credentials you entered for your own account (for example, calls to the Anthropic or OpenAI API, or fetches from the Claude / ChatGPT / Codex / Cursor web sessions you are signed into). AI Stats does not route this traffic through any intermediary. The only other requests are the anonymous Mac diagnostics described in section 3, and App Store purchases, which Apple handles.</p>
